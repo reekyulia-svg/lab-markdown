@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="uk-UA" xml:lang="uk-UA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Лабораторна робота № 3</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<h1
+id="лабораторна-робота--3-створення-документа-в-markdown">Лабораторна
+робота № 3. Створення документа в Markdown</h1>
+<p>У звіті зібрано п’ять улюблених книжок і наведено кількість сторінок
+у конкретних українськомовних виданнях. На цих даних показано, як
+записувати в Markdown вбудовані та блочні математичні формули. Діаграма
+відображає підготовку HTML і PDF з одного вихідного файла за допомогою
+Pandoc.</p>
+<h2 id="улюблені-книжки">Улюблені книжки</h2>
+<ol type="1">
+<li>Джоан Ролінґ, «Гаррі Поттер і філософський камінь».</li>
+<li>Антуан де Сент-Екзюпері, «Маленький принц».</li>
+<li>Джон Рональд Руел Толкін, «Володар Перснів. Братство Персня».</li>
+<li>Вольтер, «Кандід, або Оптимізм».</li>
+<li>Юстейн Ґордер, «Світ Софії».</li>
+</ol>
+<h2 id="обсяг-видань">Обсяг видань</h2>
+<p>У таблиці 1 кожне видання ідентифіковано за ISBN. У рядку «Кандід,
+або Оптимізм» наведено обсяг усієї збірки з трьох повістей.</p>
+<p>Таблиця 1 — Кількість сторінок в українськомовних виданнях</p>
+<table>
+<thead>
+<tr>
+<th>Книжка</th>
+<th>Видавництво, ISBN</th>
+<th style="text-align: right;">Сторінок</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Гаррі Поттер і філософський камінь</td>
+<td><a
+href="https://store.ababahalamaha.com.ua/harri-potter-i-filosofskyi-kamin">А-БА-БА-ГА-ЛА-МА-ГА,
+978-966-7047-39-9</a></td>
+<td style="text-align: right;">320</td>
+</tr>
+<tr>
+<td>Маленький принц</td>
+<td><a href="https://bohdan-books.com/catalog/book/108398/">Навчальна
+книга — Богдан, 978-966-10-4106-5</a></td>
+<td style="text-align: right;">96</td>
+</tr>
+<tr>
+<td>Володар Перснів. Братство Персня</td>
+<td><a
+href="https://astrolabium.com.ua/Lord_of_the_Rings_Part_One_Fellowship_of_the_Ring_Illustrated_Tolkien.html">Астролябія,
+978-617-664-336-4</a></td>
+<td style="text-align: right;">544</td>
+</tr>
+<tr>
+<td>Кандід, або Оптимізм</td>
+<td><a href="https://laboratory.ua/products/kandid-abo-optymizm">VERBA
+Publishing, 978-617-95440-6-4</a></td>
+<td style="text-align: right;">240</td>
+</tr>
+<tr>
+<td>Світ Софії</td>
+<td><a href="https://litopys.lviv.ua/product/svit-sofii/">Літопис,
+978-966-8853-77-7</a></td>
+<td style="text-align: right;">536</td>
+</tr>
+</tbody>
+</table>
+<h2 id="математичні-формули">Математичні формули</h2>
+<p>Нехай
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_i</annotation></semantics></math>
+— кількість сторінок в
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>-му
+виданні з таблиці 1, а
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">n=5</annotation></semantics></math>.
+Середнє обчислюємо так.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mn>347</mn><mo>,</mo><mn>2</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\bar{x} = \frac{1}{n}\sum_{i=1}^{n}x_i = 347{,}2.
+</annotation></semantics></math></p>
+<p>Розмах дорівнює різниці між найбільшим і найменшим значеннями.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><munder><mi mathvariant="normal">max</mi><mrow><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mi>n</mi></mrow></munder><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><munder><mi mathvariant="normal">min</mi><mrow><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mi>n</mi></mrow></munder><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mn>544</mn><mo>−</mo><mn>96</mn><mo>=</mo><mn>448</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+R = \max_{1\le i\le n} x_i - \min_{1\le i\le n} x_i = 544-96=448.
+</annotation></semantics></math></p>
+<p>Виправлену вибіркову дисперсію знаходимо за відхиленнями від
+середнього.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>37</mn><mspace width="0.167em"></mspace><mn>427</mn><mo>,</mo><mn>2</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+s^2=\frac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar{x})^2=37\,427{,}2.
+</annotation></semantics></math></p>
+<p>Середнє та розмах подано в сторінках, дисперсію — у квадратах
+сторінок.</p>
+<h2 id="діаграма-конвертації">Діаграма конвертації</h2>
+<p>На рисунку 1 показано, як з одного файла Pandoc формує HTML з
+виразами в MathML і PDF через LaTeX.</p>
+<pre class="text"><code>                            +--&gt; HTML (MathML)
+report.md ----&gt; Pandoc -----+
+                            +--&gt; PDF  (LaTeX)</code></pre>
+<p>Рисунок 1 — Конвертація файла report.md у два формати</p>
+<h2 id="висновки">Висновки</h2>
+<p>П’ять вибраних видань мають середній обсяг 347,2 сторінки, а різниця
+між найбільшим і найменшим виданнями становить 448 сторінок. Pandoc
+відтворює список книжок, таблицю, формули й текстову діаграму в HTML та
+PDF з одного файла Markdown.</p>
+</body>
+</html>
